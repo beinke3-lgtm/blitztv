@@ -58,6 +58,7 @@
       </svg>BlitzTV</a>
     <nav>
       <a href="#features">Funkcje</a>
+      <a href="#tech">Technologia</a>
       <a href="#screens">Zrzuty ekranu</a>
       <a href="#faq">Pytania</a>
       <select class="lang" aria-label="Language" onchange="location.href=this.value"><option value="index.html">Deutsch</option><option value="en.html">English</option><option value="fr.html">Fran&#231;ais</option><option value="es.html">Espa&#241;ol</option><option value="it.html">Italiano</option><option value="pt.html">Portugu&#234;s</option><option value="nl.html">Nederlands</option><option value="pl.html" selected>Polski</option><option value="tr.html">T&#252;rk&#231;e</option><option value="ru.html">Русский</option><option value="zh.html">中文</option><option value="ja.html">日本語</option><option value="ar.html">العربية</option><option value="ko.html">한국어</option></select>
@@ -78,10 +79,7 @@
       <div class="price">7 dni za darmo &#183; potem jednorazowy zakup &#183; bez abonamentu</div>
     </div>
     <div class="stage in" style="--i:4">
-      <div class="tilt">
-        <img class="shot" src="img/en-1-live.jpg" width="1600" height="870" alt="BlitzTV: telewizja na żywo z listą kanał&#243;w, bieżącym programem i przewodnikiem">
-        <span class="sheen" aria-hidden="true"></span>
-      </div>
+      <img class="shot" src="img/en-1-live.jpg" width="1600" height="870" alt="BlitzTV: telewizja na żywo z listą kanał&#243;w, bieżącym programem i przewodnikiem">
     </div>
   </div>
 </div>
@@ -124,6 +122,41 @@
       <div class="card rv"><div class="icon ring"><svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 21h4"/></svg></div><h3>Przypomnienia</h3><p>Kliknij dzwonek: tuż przed startem pojawi się powiadomienie. BlitzTV może nawet sam przełączyć kanał.</p></div>
       <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.5 6.5 0 0 0 10 10z"/></svg></div><h3>Wyłącznik czasowy</h3><p>Od 15 minut do 3 godzin albo na koniec programu lub filmu – dźwięk łagodnie cichnie.</p></div>
       <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 5.5v13l9-6.5z"/><path d="M16.5 5.5v13M20.5 5.5v13"/></svg></div><h3>Przewodnik M3U i klawisze multimedialne</h3><p>Przewodnik (EPG) teraz także dla playlist M3U. Działają klawisze multimedialne i sterowanie Windows.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="tech">
+  <div class="wrap">
+    <h2 class="rv">Pod maską</h2>
+    <p class="sub rv">Lekka konstrukcja, żeby działało szybko – nawet przy dziesiątkach tysięcy kanał&#243;w.</p>
+    <div class="flow rv" aria-hidden="true">
+      <div class="node"><div class="dot"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div><b>Twoja playlista</b><span>Xtream · M3U · XMLTV</span></div>
+      <div class="link"><i></i></div>
+      <div class="node core"><div class="dot"><svg viewBox="0 0 100 100"><polygon points="55.5,10.5 72,10.5 58.5,41.5 74.5,41.5 42,90.5 50.5,54.5 30,54.5"/></svg></div><b>BlitzTV</b><span>Natywna aplikacja Windows</span></div>
+      <div class="link"><i></i></div>
+      <div class="node"><div class="dot"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="1.5"/><path d="M7 17v3M11 17v3M15 17v3M7 4v3M17 4v3M8 10.5h3v3H8z"/></svg></div><b>Karta graficzna</b><span>Dekodowanie sprzętowe</span></div>
+      <div class="link"><i></i></div>
+      <div class="node"><div class="dot"><svg viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8.5 21h7M12 17v4"/></svg></div><b>Ekran</b><span>Do 4K, bez pas&#243;w</span></div>
+    </div>
+    <div class="grid two">
+      <div class="card rv"><h3>Natywna, nie przeglądarka</h3><p>Prawdziwa aplikacja Windows w C# i .NET – nie opakowana przeglądarka. Szybko się uruchamia, zużywa mało pamięci i działa płynnie także na starszych komputerach.</p></div>
+      <div class="card rv"><h3>Sprawdzone odtwarzanie</h3><p>Odtwarzaniem zajmują się mpv i FFmpeg – sprawdzona technologia open source. Karta graficzna dekoduje H.264 i H.265/HEVC; usuwanie przeplotu i wyr&#243;wnanie głośności są wbudowane.</p></div>
+      <div class="card rv"><h3>Ogromne listy bez zacięć</h3><p>Rysowane jest tylko to, co widzisz. Loga kanał&#243;w ładują się, gdy pojawiają się na ekranie, i trafiają do pamięci podręcznej. Wyszukiwanie działa bezpośrednio w pamięci.</p></div>
+      <div class="card rv"><h3>Oszczędza limit połączeń</h3><p>Przy szybkim przełączaniu BlitzTV otwiera tylko kanał, na kt&#243;rym się zatrzymasz. Program jest pobierany tylko dla widocznych kanał&#243;w – dostawca dostaje niewiele zapytań.</p></div>
+      <div class="card rv"><h3>Samo trzyma połączenie</h3><p>Gdy strumień się zatnie, BlitzTV wykrywa to w kilka sekund i łączy ponownie – filmy wracają w to samo miejsce. Błędne strefy czasowe w programie dostawcy są poprawiane automatycznie.</p></div>
+      <div class="card rv"><h3>Bezpiecznie zapisane</h3><p>Hasła i linki do playlist są szyfrowane ochroną danych Windows (DPAPI) i powiązane z Twoim kontem użytkownika. Bez telemetrii, bez konta – a dzienniki nigdy nie zawierają danych logowania.</p></div>
+    </div>
+    <div class="spec rv">
+      <h3>Dane techniczne</h3>
+      <dl>
+        <div><dt>System</dt><dd>Windows 10 i 11 (64-bit)</dd></div>
+        <div><dt>Źr&#243;dła</dt><dd dir="ltr">Xtream Codes · M3U / M3U8 · XMLTV</dd></div>
+        <div><dt>Strumienie</dt><dd dir="ltr">HLS · MPEG-TS · HTTP(S) · RTSP · RTP/UDP · RTMP · SRT</dd></div>
+        <div><dt>Wideo</dt><dd>Dekodowanie sprzętowe na karcie graficznej, do 4K</dd></div>
+        <div><dt>Języki</dt><dd>14 – w tym arabski od prawej do lewej</dd></div>
+        <div><dt>Aktualizacje</dt><dd>Automatycznie przez Microsoft Store</dd></div>
+      </dl>
     </div>
   </div>
 </section>
@@ -187,17 +220,7 @@
 
 <footer>
   <div class="wrap">
-    <div class="cols">
-      <div>
-        <h4>Nota prawna</h4>
-        <address>Blitz Software<br>Tom Beinke<br>Liegnitzer Straße 6<br>32549 Bad Oeynhausen<br>Niemcy<br>
-          E-Mail: <a href="mailto:beinke3@gmail.com">beinke3@gmail.com</a></address>
-      </div>
-      <div>
-        <h4>Informacje prawne</h4>
-        <a href="privacy.html">Polityka prywatności</a><br><a href="press.html">Prasa</a>
-      </div>
-    </div>
+    <p class="links"><a href="impressum.html">Nota prawna</a><a href="privacy.html">Polityka prywatności</a><a href="press.html">Prasa</a></p>
     <p class="note">BlitzTV nie zawiera kanał&#243;w, film&#243;w ani innych treści i nie jest powiązany z żadnym dostawcą IPTV. Microsoft, Windows i Xbox są znakami towarowymi grupy Microsoft. © 2026 Blitz Software</p>
   </div>
 </footer>

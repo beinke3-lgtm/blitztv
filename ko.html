@@ -58,6 +58,7 @@
       </svg>BlitzTV</a>
     <nav>
       <a href="#features">기능</a>
+      <a href="#tech">기술</a>
       <a href="#screens">화면</a>
       <a href="#faq">자주 묻는 질문</a>
       <select class="lang" aria-label="Language" onchange="location.href=this.value"><option value="index.html">Deutsch</option><option value="en.html">English</option><option value="fr.html">Fran&#231;ais</option><option value="es.html">Espa&#241;ol</option><option value="it.html">Italiano</option><option value="pt.html">Portugu&#234;s</option><option value="nl.html">Nederlands</option><option value="pl.html">Polski</option><option value="tr.html">T&#252;rk&#231;e</option><option value="ru.html">Русский</option><option value="zh.html">中文</option><option value="ja.html">日本語</option><option value="ar.html">العربية</option><option value="ko.html" selected>한국어</option></select>
@@ -78,10 +79,7 @@
       <div class="price">7일 무료 체험 &#183; 이후 한 번 구매 &#183; 구독 없음</div>
     </div>
     <div class="stage in" style="--i:4">
-      <div class="tilt">
-        <img class="shot" src="img/en-1-live.jpg" width="1600" height="870" alt="BlitzTV: 채널 목록, 현재 방송, 편성표가 있는 실시간 TV">
-        <span class="sheen" aria-hidden="true"></span>
-      </div>
+      <img class="shot" src="img/en-1-live.jpg" width="1600" height="870" alt="BlitzTV: 채널 목록, 현재 방송, 편성표가 있는 실시간 TV">
     </div>
   </div>
 </div>
@@ -124,6 +122,41 @@
       <div class="card rv"><div class="icon ring"><svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 21h4"/></svg></div><h3>알림</h3><p>종을 클릭하면 시작 직전에 알림이 옵니다. BlitzTV가 자동으로 채널을 바꿀 수도 있습니다.</p></div>
       <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.5 6.5 0 0 0 10 10z"/></svg></div><h3>취침 타이머</h3><p>15분부터 3시간까지, 또는 프로그램이나 영화가 끝날 때 – 소리가 부드럽게 줄어듭니다.</p></div>
       <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 5.5v13l9-6.5z"/><path d="M16.5 5.5v13M20.5 5.5v13"/></svg></div><h3>M3U 편성표와 미디어 키</h3><p>이제 M3U 재생목록에서도 편성표(EPG)를 지원합니다. 미디어 키와 Windows 미디어 컨트롤이 작동합니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="tech">
+  <div class="wrap">
+    <h2 class="rv">내부 구조</h2>
+    <p class="sub rv">채널이 수만 개여도 빠르도록 가볍게 만들었습니다.</p>
+    <div class="flow rv" aria-hidden="true">
+      <div class="node"><div class="dot"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div><b>내 재생목록</b><span>Xtream · M3U · XMLTV</span></div>
+      <div class="link"><i></i></div>
+      <div class="node core"><div class="dot"><svg viewBox="0 0 100 100"><polygon points="55.5,10.5 72,10.5 58.5,41.5 74.5,41.5 42,90.5 50.5,54.5 30,54.5"/></svg></div><b>BlitzTV</b><span>네이티브 Windows 앱</span></div>
+      <div class="link"><i></i></div>
+      <div class="node"><div class="dot"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="1.5"/><path d="M7 17v3M11 17v3M15 17v3M7 4v3M17 4v3M8 10.5h3v3H8z"/></svg></div><b>그래픽 카드</b><span>하드웨어 디코딩</span></div>
+      <div class="link"><i></i></div>
+      <div class="node"><div class="dot"><svg viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8.5 21h7M12 17v4"/></svg></div><b>화면</b><span>최대 4K, 검은 띠 없음</span></div>
+    </div>
+    <div class="grid two">
+      <div class="card rv"><h3>브라우저가 아닌 네이티브 앱</h3><p>C#과 .NET으로 만든 진짜 Windows 앱이며, 브라우저를 감싼 앱이 아닙니다. 빠르게 시작되고 메모리를 적게 쓰며 오래된 PC에서도 부드럽게 작동합니다.</p></div>
+      <div class="card rv"><h3>검증된 재생 기술</h3><p>재생은 검증된 오픈 소스 기술인 mpv와 FFmpeg를 사용합니다. H.264와 H.265/HEVC는 그래픽 카드가 디코딩하며, 디인터레이스와 볼륨 평준화가 내장되어 있습니다.</p></div>
+      <div class="card rv"><h3>거대한 목록도 끊김 없이</h3><p>화면에 보이는 부분만 그립니다. 채널 로고는 보일 때 불러오고 캐시에 저장됩니다. 검색은 메모리에서 바로 실행됩니다.</p></div>
+      <div class="card rv"><h3>연결 제한을 아껴 줍니다</h3><p>채널을 빠르게 넘겨도 BlitzTV는 최종적으로 멈춘 채널만 엽니다. 편성 정보는 보이는 채널에 대해서만 불러오므로 제공업체에 요청이 적게 갑니다.</p></div>
+      <div class="card rv"><h3>알아서 연결을 유지</h3><p>스트림이 멈추면 BlitzTV가 몇 초 안에 감지해 다시 연결하며, 영화는 같은 위치에서 이어집니다. 제공업체 편성표의 잘못된 시간대도 자동으로 보정합니다.</p></div>
+      <div class="card rv"><h3>안전한 저장</h3><p>비밀번호와 재생목록 링크는 Windows 데이터 보호(DPAPI)로 암호화되어 사용자 계정에 묶입니다. 원격 측정 없음, 계정 없음 – 로그에는 로그인 정보가 절대 남지 않습니다.</p></div>
+    </div>
+    <div class="spec rv">
+      <h3>사양</h3>
+      <dl>
+        <div><dt>시스템</dt><dd>Windows 10 및 11 (64비트)</dd></div>
+        <div><dt>소스</dt><dd dir="ltr">Xtream Codes · M3U / M3U8 · XMLTV</dd></div>
+        <div><dt>스트림</dt><dd dir="ltr">HLS · MPEG-TS · HTTP(S) · RTSP · RTP/UDP · RTMP · SRT</dd></div>
+        <div><dt>비디오</dt><dd>그래픽 카드 하드웨어 디코딩, 최대 4K</dd></div>
+        <div><dt>언어</dt><dd>14개 – 오른쪽에서 왼쪽으로 쓰는 아랍어 포함</dd></div>
+        <div><dt>업데이트</dt><dd>Microsoft Store를 통해 자동</dd></div>
+      </dl>
     </div>
   </div>
 </section>
@@ -187,17 +220,7 @@
 
 <footer>
   <div class="wrap">
-    <div class="cols">
-      <div>
-        <h4>법적 고지 (Impressum)</h4>
-        <address>Blitz Software<br>Tom Beinke<br>Liegnitzer Straße 6<br>32549 Bad Oeynhausen<br>독일<br>
-          E-Mail: <a href="mailto:beinke3@gmail.com">beinke3@gmail.com</a></address>
-      </div>
-      <div>
-        <h4>법적 정보</h4>
-        <a href="privacy.html">개인정보 처리방침</a><br><a href="press.html">보도 자료</a>
-      </div>
-    </div>
+    <p class="links"><a href="impressum.html">법적 고지 (Impressum)</a><a href="privacy.html">개인정보 처리방침</a><a href="press.html">보도 자료</a></p>
     <p class="note">BlitzTV는 채널, 영화 등 어떤 콘텐츠도 포함하지 않으며 어떤 IPTV 제공업체와도 관련이 없습니다. Microsoft, Windows, Xbox는 Microsoft 그룹의 상표입니다. © 2026 Blitz Software</p>
   </div>
 </footer>

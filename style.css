@@ -76,15 +76,9 @@ nav a:hover::after { transform: scaleX(1); }
 .cta svg { width: 22px; height: 22px; }
 .price { color: var(--muted); font-size: 15px; margin-top: 14px; }
 
-.stage { margin: 50px auto 0; perspective: 1600px; }
-.tilt { position: relative; border-radius: var(--radius); transform-style: preserve-3d; will-change: transform;
-  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) scale(var(--sc, 1)); transition: transform .5s var(--ease); }
-.tilt.live { transition: transform .12s linear; }
+.stage { margin: 50px auto 0; }
 .shot { border-radius: var(--radius); border: 1px solid var(--line);
   box-shadow: 0 40px 100px rgba(0, 0, 0, .6), 0 0 0 1px rgba(199, 52, 79, .15), 0 0 120px rgba(155, 27, 53, .18); }
-.sheen { position: absolute; inset: 0; border-radius: var(--radius); pointer-events: none; opacity: 0; transition: opacity .4s;
-  background: radial-gradient(600px circle at var(--sx, 50%) var(--sy, 0%), rgba(255, 255, 255, .09), transparent 45%); }
-.tilt:hover .sheen { opacity: 1; }
 
 /* Zahlen */
 .stats { padding: 40px 0 10px; }
@@ -117,6 +111,37 @@ section p.sub { color: var(--muted); text-align: center; max-width: 680px; margi
 .card:hover .icon { transform: translateY(-2px) scale(1.06); background: rgba(199, 52, 79, .3); }
 .card:hover .icon.ring svg { animation: ring .7s var(--ease); transform-origin: 50% 15%; }
 @keyframes ring { 20% { transform: rotate(14deg); } 40% { transform: rotate(-11deg); } 60% { transform: rotate(7deg); } 80% { transform: rotate(-3deg); } }
+
+/* Unter der Haube: Weg des Bildes (Playlist → BlitzTV → Grafikkarte → Bildschirm), Lichtpunkte laufen die Linien entlang */
+.flow { display: flex; align-items: flex-start; justify-content: center; margin: 0 auto 46px; max-width: 980px; }
+.node { flex: 0 0 150px; text-align: center; }
+.node .dot { width: 64px; height: 64px; margin: 0 auto 12px; border-radius: 18px; background: var(--panel); border: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: center; color: var(--accent-light); }
+.node .dot svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.node.core .dot { background: linear-gradient(135deg, #C7344F, #7A1228); border-color: transparent; color: #fff;
+  box-shadow: 0 0 0 0 rgba(199, 52, 79, .5); animation: pulse 3s ease-out infinite; }
+.node.core .dot svg { width: 34px; height: 34px; fill: #fff; stroke: none; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(199, 52, 79, .45); } 70%, 100% { box-shadow: 0 0 0 16px rgba(199, 52, 79, 0); } }
+.node b { display: block; font-size: 16px; }
+.node span { display: block; color: var(--muted); font-size: 13.5px; margin-top: 2px; }
+.link { flex: 1 1 60px; height: 2px; margin-top: 31px; position: relative; overflow: hidden;
+  background: linear-gradient(90deg, rgba(199, 52, 79, .15), rgba(199, 52, 79, .4), rgba(199, 52, 79, .15)); border-radius: 2px; }
+.link i { position: absolute; top: -2px; left: 0; width: 40px; height: 6px; border-radius: 3px;
+  background: radial-gradient(closest-side, #fff, rgba(232, 104, 127, .8) 45%, transparent); animation: travel 2.4s linear infinite; }
+.link:nth-of-type(4) i { animation-delay: .8s; }
+.link:nth-of-type(6) i { animation-delay: 1.6s; }
+@keyframes travel { from { left: -40px; } to { left: 100%; } }
+[dir="rtl"] .link i { animation-name: travel-rtl; left: auto; }
+@keyframes travel-rtl { from { right: -40px; } to { right: 100%; } }
+.grid.two { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+.grid.two .card h3 { margin-top: 0; }
+.spec { margin: 34px auto 0; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 28px; }
+.spec h3 { margin: 0 0 14px; font-size: 18px; }
+.spec dl { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); column-gap: 40px; }
+.spec dl div { display: grid; grid-template-columns: 130px 1fr; gap: 16px; padding: 11px 0; border-top: 1px solid var(--line); }
+.spec dt { color: var(--muted); font-size: 15px; }
+.spec dd { margin: 0; font-size: 15.5px; }
+[dir="rtl"] .spec dd[dir="ltr"] { text-align: right; }
 
 /* Schritte */
 .steps { counter-reset: s; display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
@@ -163,11 +188,11 @@ details p { color: var(--muted); margin: 10px 0 0; }
 .end h2 { font-size: clamp(30px, 4vw, 44px); }
 
 /* Fuß */
-footer { border-top: 1px solid var(--line); padding: 40px 0 50px; color: var(--muted); font-size: 14.5px; }
-footer .cols { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
-footer h4 { color: var(--fg); margin: 0 0 8px; font-size: 15px; }
-footer address { font-style: normal; }
-footer .note { margin-top: 26px; font-size: 13px; }
+footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: #7d7178; font-size: 13px; }
+footer .links { margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+footer .links a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(167, 156, 163, .4); }
+footer .links a:hover { color: var(--fg); text-decoration-color: var(--accent-light); }
+footer .note { margin: 0; }
 
 /* Einblenden beim Scrollen (nur mit JavaScript, sonst sofort sichtbar) */
 .js .rv { opacity: 0; transform: translateY(22px); transition: opacity .8s var(--ease), transform .8s var(--ease), border-color .35s, box-shadow .35s;
@@ -179,7 +204,12 @@ footer .note { margin-top: 26px; font-size: 13px; }
   .show { grid-template-columns: 1fr; }
   .tabs { flex-direction: row; overflow-x: auto; scrollbar-width: none; }
   .tabs button { flex: 0 0 72%; font-size: 14.5px; }
+  .flow { flex-direction: column; align-items: center; }
+  .node { flex: none; }
+  .link { flex: none; width: 2px; height: 36px; margin: 2px 0 12px; }
+  .link i, [dir="rtl"] .link i { width: 6px; height: 30px; left: -2px; right: auto; animation-name: travel-down; }
 }
+@keyframes travel-down { from { top: -30px; } to { top: 100%; } }
 @media (max-width: 640px) {
   nav a:not(.lang) { display: none; }
   .hero { padding-top: 48px; }
@@ -189,5 +219,4 @@ footer .note { margin-top: 26px; font-size: 13px; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .in, .js .rv { opacity: 1; transform: none; filter: none; }
   .logo .charge { transform: none; }
-  .tilt { transform: none; }
 }

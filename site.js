@@ -37,38 +37,19 @@
     setTimeout(() => requestAnimationFrame(step), 200 + 90 * (+getComputedStyle(n.parentElement).getPropertyValue('--d') || 0));
   }
 
-  // Kopf + Lesefortschritt, Bühnenbild "öffnet" sich beim Scrollen
+  // Kopf + Lesefortschritt
   const header = document.querySelector('header'), bar = document.querySelector('.progress');
-  const tilt = document.querySelector('.tilt');
-  let px = 0, py = 0, hover = false, ticking = false;
+  let ticking = false;
   function frame() {
     ticking = false;
     const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
     header.classList.toggle('scrolled', y > 8);
     bar.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
-    if (still || !tilt) return;
-    const k = Math.min(1, y / 420);              // 0 = oben, 1 = nach 420 px gescrollt
-    const rx = (1 - k) * 7 + (hover ? -py * 4 : 0);
-    const ry = hover ? px * 5 : 0;
-    tilt.style.setProperty('--rx', rx.toFixed(2) + 'deg');
-    tilt.style.setProperty('--ry', ry.toFixed(2) + 'deg');
-    tilt.style.setProperty('--sc', (0.955 + 0.045 * k).toFixed(4));
   }
   const queue = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
   addEventListener('scroll', queue, { passive: true });
   addEventListener('resize', queue);
   frame();
-
-  if (tilt && fine && !still) {
-    tilt.addEventListener('pointermove', e => {
-      const r = tilt.getBoundingClientRect();
-      px = (e.clientX - r.left) / r.width - .5; py = (e.clientY - r.top) / r.height - .5;
-      hover = true; tilt.classList.add('live');
-      tilt.style.setProperty('--sx', (px + .5) * 100 + '%'); tilt.style.setProperty('--sy', (py + .5) * 100 + '%');
-      queue();
-    });
-    tilt.addEventListener('pointerleave', () => { hover = false; tilt.classList.remove('live'); queue(); });
-  }
 
   // Licht unter der Maus auf Karten
   if (fine) document.querySelectorAll('.card, .step').forEach(c => c.addEventListener('pointermove', e => {
