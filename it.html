@@ -31,6 +31,7 @@
 <meta property="og:image" content="https://beinke3-lgtm.github.io/blitztv/img/og.jpg">
 <meta property="og:url" content="https://beinke3-lgtm.github.io/blitztv/it.html">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"BlitzTV","applicationCategory":"MultimediaApplication",
  "operatingSystem":"Windows 10, Windows 11","inLanguage":"it","description":"TV in diretta, film e serie dalla tua playlist – veloce, chiaro, senza abbonamento.",
@@ -41,9 +42,20 @@
 </head>
 <body>
 
+<div class="progress" aria-hidden="true"></div>
+
 <header>
   <div class="wrap">
-    <a class="brand" href="#"><img src="img/logo.png" alt="">BlitzTV</a>
+    <a class="brand" href="#">
+      <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C7344F"/><stop offset="1" stop-color="#7A1228"/></linearGradient>
+          <clipPath id="bolt"><polygon points="55.5,10.5 72,10.5 58.5,41.5 74.5,41.5 42,90.5 50.5,54.5 30,54.5"/></clipPath>
+        </defs>
+        <rect width="100" height="100" rx="22" fill="url(#lg)"/>
+        <polygon points="55.5,10.5 72,10.5 58.5,41.5 74.5,41.5 42,90.5 50.5,54.5 30,54.5" fill="rgba(255,255,255,.28)"/>
+        <g clip-path="url(#bolt)"><rect class="charge" width="100" height="100" fill="#fff"/></g>
+      </svg>BlitzTV</a>
     <nav>
       <a href="#features">Funzioni</a>
       <a href="#screens">Immagini</a>
@@ -54,91 +66,119 @@
 </header>
 
 <div class="hero">
+  <div class="aura" aria-hidden="true"><i></i><i></i></div>
   <div class="wrap">
-    <h1>Il lettore <span>IPTV veloce</span><br>per Windows</h1>
-    <p class="lead">TV in diretta con guida, film e serie con ripresa – dalla tua playlist. Inserisci l&#39;accesso Xtream Codes o il link M3U ed &#232; fatta. Senza indirizzo MAC, senza caricare nulla su siti esterni, senza abbonamento.</p>
-    <a class="cta" href="https://apps.microsoft.com/detail/9N7PVLDVX9PN?cid=website-it">
-      <svg viewBox="0 0 23 23" aria-hidden="true"><path fill="#fff" d="M1 1h10v10H1zM12 1h10v10H12zM1 12h10v10H1zM12 12h10v10H12z"/></svg>
-      Scarica da Microsoft Store
-    </a>
-    <div class="price">Prova gratuita di 7 giorni &#183; poi acquisto unico &#183; nessun abbonamento</div>
-    <img class="shot" src="img/en-1-live.jpg" width="1600" height="870" alt="BlitzTV: TV in diretta con elenco canali, programma in onda e guida">
+    <h1><span class="in" style="--i:0">Il lettore <em>IPTV veloce</em></span><br><span class="in" style="--i:1">per Windows</span></h1>
+    <p class="lead in" style="--i:2">TV in diretta con guida, film e serie con ripresa – dalla tua playlist. Inserisci l&#39;accesso Xtream Codes o il link M3U ed &#232; fatta. Senza indirizzo MAC, senza caricare nulla su siti esterni, senza abbonamento.</p>
+    <div class="in" style="--i:3">
+      <a class="cta" href="https://apps.microsoft.com/detail/9N7PVLDVX9PN?cid=website-it">
+        <svg viewBox="0 0 23 23" aria-hidden="true"><path fill="#fff" d="M1 1h10v10H1zM12 1h10v10H12zM1 12h10v10H1zM12 12h10v10H12z"/></svg>
+        Scarica da Microsoft Store
+      </a>
+      <div class="price">Prova gratuita di 7 giorni &#183; poi acquisto unico &#183; nessun abbonamento</div>
+    </div>
+    <div class="stage in" style="--i:4">
+      <div class="tilt">
+        <img class="shot" src="img/en-1-live.jpg" width="1600" height="870" alt="BlitzTV: TV in diretta con elenco canali, programma in onda e guida">
+        <span class="sheen" aria-hidden="true"></span>
+      </div>
+    </div>
   </div>
 </div>
 
+<section class="stats">
+  <div class="wrap">
+    <div class="statgrid">
+      <div class="stat rv"><div class="num" dir="ltr" data-to="50000">50,000</div><p>canali – elenco caricato in circa 3 secondi</p></div>
+      <div class="stat rv"><div class="num" dir="ltr" data-from="9.9" data-to="0.4" data-dec="1" data-pre="&lt; " data-suf=" s">&lt; 0.4 s</div><p>ricerca in 100.000 film e 3,6 milioni di programmi</p></div>
+      <div class="stat rv"><div class="num" dir="ltr" data-to="4" data-suf="K">4K</div><p>decodifica hardware sulla scheda grafica</p></div>
+      <div class="stat rv"><div class="num" dir="ltr" data-from="100" data-to="0">0</div><p>pubblicit&#224;, tracciamento o account obbligatori</p></div>
+    </div>
+    <p class="statnote rv">Misurato in un test di carico: 50.000 canali, 100.000 film, 3,6 milioni di programmi.</p>
+  </div>
+</section>
+
 <section id="features">
   <div class="wrap">
-    <h2>Tutto ci&#242; che serve a un buon lettore IPTV</h2>
-    <p class="sub">Leggero, veloce e chiaro – anche con decine di migliaia di canali e film.</p>
+    <h2 class="rv">Tutto ci&#242; che serve a un buon lettore IPTV</h2>
+    <p class="sub rv">Leggero, veloce e chiaro – anche con decine di migliaia di canali e film.</p>
     <div class="grid">
-      <div class="card"><div class="icon">📺</div><h3>TV in diretta con guida</h3><p>Il programma in onda con barra di avanzamento direttamente nell&#39;elenco, pi&#249; quello che segue.</p></div>
-      <div class="card"><div class="icon">🎬</div><h3>Film e serie</h3><p>Pagina dei dettagli con copertina, trama e voto. Stagioni ed episodi chiari, riprendi da dove avevi lasciato.</p></div>
-      <div class="card"><div class="icon">⏪</div><h3>Catch-up</h3><p>Rivedi i programmi persi negli ultimi giorni – se il tuo provider lo supporta.</p></div>
-      <div class="card"><div class="icon">🖥️</div><h3>Secondo schermo</h3><p>Video a schermo intero sul secondo monitor, elenchi sul primo. La condivisione su Discord mostra solo l&#39;immagine, senza bande nere.</p></div>
-      <div class="card"><div class="icon">⚡</div><h3>Fluido fino al 4K</h3><p>Riproduzione con accelerazione hardware, zapping rapido e riconnessione automatica in caso di interruzioni.</p></div>
-      <div class="card"><div class="icon">🔊</div><h3>Audio e sottotitoli</h3><p>Scegli traccia audio e sottotitoli – BlitzTV ricorda la tua lingua per il film successivo.</p></div>
-      <div class="card"><div class="icon">🌍</div><h3>14 lingue</h3><p>Italiano, inglese, tedesco, francese, spagnolo, portoghese, turco, polacco, russo, arabo e altre.</p></div>
-      <div class="card"><div class="icon">🔒</div><h3>Niente pubblicit&#224; n&#233; tracciamento</h3><p>I tuoi dati di accesso restano cifrati sul tuo PC. BlitzTV non raccoglie dati.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 2.5l4 3.5 4-3.5M9 21h6"/></svg></div><h3>TV in diretta con guida</h3><p>Il programma in onda con barra di avanzamento direttamente nell&#39;elenco, pi&#249; quello che segue.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7.5 4v16M16.5 4v16M3 9h4.5M3 15h4.5M16.5 9H21M16.5 15H21"/></svg></div><h3>Film e serie</h3><p>Pagina dei dettagli con copertina, trama e voto. Stagioni ed episodi chiari, riprendi da dove avevi lasciato.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1"/><path d="M3.5 4v4.5H8"/><path d="M12 7.5V12l3 2"/></svg></div><h3>Catch-up</h3><p>Rivedi i programmi persi negli ultimi giorni – se il tuo provider lo supporta.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="12" height="9" rx="1.5"/><rect x="15.5" y="8" width="6.5" height="9" rx="1.5"/><path d="M6 19h4M8 14v5"/></svg></div><h3>Secondo schermo</h3><p>Video a schermo intero sul secondo monitor, elenchi sul primo. La condivisione su Discord mostra solo l&#39;immagine, senza bande nere.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M13.5 2.5 5 13.5h6.5l-1 8 8.5-11h-6.5z"/></svg></div><h3>Fluido fino al 4K</h3><p>Riproduzione con accelerazione hardware, zapping rapido e riconnessione automatica in caso di interruzioni.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 9h3.5L12 5v14l-4.5-4H4z"/><path d="M16 9.5a3.5 3.5 0 0 1 0 5M18.5 7a7 7 0 0 1 0 10"/></svg></div><h3>Audio e sottotitoli</h3><p>Scegli traccia audio e sottotitoli – BlitzTV ricorda la tua lingua per il film successivo.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9M12 3C9.4 5.6 8.2 8.6 8.2 12s1.2 6.4 3.8 9"/></svg></div><h3>14 lingue</h3><p>Italiano, inglese, tedesco, francese, spagnolo, portoghese, turco, polacco, russo, arabo e altre.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3M12 15v2"/></svg></div><h3>Niente pubblicit&#224; n&#233; tracciamento</h3><p>I tuoi dati di accesso restano cifrati sul tuo PC. BlitzTV non raccoglie dati.</p></div>
     </div>
   </div>
 </section>
 
 <section id="new" class="band">
   <div class="wrap">
-    <h2>Novit&#224; della versione 1.3</h2>
-    <p class="sub">Pi&#249; comodit&#224; per guardare la TV sul PC.</p>
+    <h2 class="rv">Novit&#224; della versione 1.3</h2>
+    <p class="sub rv">Pi&#249; comodit&#224; per guardare la TV sul PC.</p>
     <div class="grid">
-      <div class="card"><div class="icon">🔎</div><h3>Ricerca nella guida</h3><p>Trova il tuo programma preferito su tutti i canali: canali, programmi o entrambi.</p></div>
-      <div class="card"><div class="icon">🔔</div><h3>Promemoria</h3><p>Clicca sulla campanella: poco prima dell&#39;inizio arriva un avviso. BlitzTV pu&#242; anche cambiare canale da solo.</p></div>
-      <div class="card"><div class="icon">🌙</div><h3>Timer di spegnimento</h3><p>Da 15 minuti a 3 ore, o a fine programma o film: il volume si abbassa dolcemente.</p></div>
-      <div class="card"><div class="icon">⏯️</div><h3>Guida M3U e tasti multimediali</h3><p>Guida (EPG) ora anche per le playlist M3U. Funzionano i tasti multimediali e i controlli di Windows.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg></div><h3>Ricerca nella guida</h3><p>Trova il tuo programma preferito su tutti i canali: canali, programmi o entrambi.</p></div>
+      <div class="card rv"><div class="icon ring"><svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 21h4"/></svg></div><h3>Promemoria</h3><p>Clicca sulla campanella: poco prima dell&#39;inizio arriva un avviso. BlitzTV pu&#242; anche cambiare canale da solo.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.5 6.5 0 0 0 10 10z"/></svg></div><h3>Timer di spegnimento</h3><p>Da 15 minuti a 3 ore, o a fine programma o film: il volume si abbassa dolcemente.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 5.5v13l9-6.5z"/><path d="M16.5 5.5v13M20.5 5.5v13"/></svg></div><h3>Guida M3U e tasti multimediali</h3><p>Guida (EPG) ora anche per le playlist M3U. Funzionano i tasti multimediali e i controlli di Windows.</p></div>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2>Pronto in un minuto</h2>
-    <p class="sub">Niente indirizzi MAC da copiare, nessun sito per caricare la playlist.</p>
+    <h2 class="rv">Pronto in un minuto</h2>
+    <p class="sub rv">Niente indirizzi MAC da copiare, nessun sito per caricare la playlist.</p>
     <div class="steps">
-      <div class="step"><h3>Installa</h3><p>Scarica BlitzTV da Microsoft Store – 7 giorni gratis, senza registrazione.</p></div>
-      <div class="step"><h3>Aggiungi la playlist</h3><p>Server, nome utente e password del tuo provider – oppure incolla semplicemente il link M3U.</p></div>
-      <div class="step"><h3>Guarda</h3><p>In pochi secondi vedi tutti i canali, i film e le serie. Basta un clic.</p></div>
+      <div class="step rv"><h3>Installa</h3><p>Scarica BlitzTV da Microsoft Store – 7 giorni gratis, senza registrazione.</p></div>
+      <div class="step rv"><h3>Aggiungi la playlist</h3><p>Server, nome utente e password del tuo provider – oppure incolla semplicemente il link M3U.</p></div>
+      <div class="step rv"><h3>Guarda</h3><p>In pochi secondi vedi tutti i canali, i film e le serie. Basta un clic.</p></div>
     </div>
   </div>
 </section>
 
 <section id="screens">
   <div class="wrap">
-    <h2>Ecco BlitzTV</h2>
-    <p class="sub">Scuro, sobrio e concentrato sull&#39;essenziale.</p>
-    <div class="gallery">
-      <figure><img src="img/en-2-series.jpg" loading="lazy" alt="Serie chiare: stagioni, episodi, ripresa"><figcaption>Serie chiare: stagioni, episodi, ripresa</figcaption></figure>
-      <figure><img src="img/en-3-movie.jpg" loading="lazy" alt="Pagina dei dettagli con trama e valutazione"><figcaption>Pagina dei dettagli con trama e valutazione</figcaption></figure>
-      <figure><img src="img/en-4-archive.jpg" loading="lazy" alt="Catch-up: rivedi i programmi persi"><figcaption>Catch-up: rivedi i programmi persi</figcaption></figure>
-      <figure><img src="img/en-5-fullscreen.jpg" loading="lazy" alt="Schermo intero con una barra di controllo elegante"><figcaption>Schermo intero con una barra di controllo elegante</figcaption></figure>
+    <h2 class="rv">Ecco BlitzTV</h2>
+    <p class="sub rv">Scuro, sobrio e concentrato sull&#39;essenziale.</p>
+    <div class="show rv">
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="true">Serie chiare: stagioni, episodi, ripresa</button>
+        <button role="tab" aria-selected="false">Pagina dei dettagli con trama e valutazione</button>
+        <button role="tab" aria-selected="false">Catch-up: rivedi i programmi persi</button>
+        <button role="tab" aria-selected="false">Schermo intero con una barra di controllo elegante</button>
+      </div>
+      <div class="frames">
+        <img class="on" src="img/en-2-series.jpg" width="1600" height="870" alt="Serie chiare: stagioni, episodi, ripresa">
+        <img src="img/en-3-movie.jpg" width="1600" height="870" loading="lazy" alt="Pagina dei dettagli con trama e valutazione">
+        <img src="img/en-4-archive.jpg" width="1600" height="870" loading="lazy" alt="Catch-up: rivedi i programmi persi">
+        <img src="img/en-5-fullscreen.jpg" width="1600" height="900" loading="lazy" alt="Schermo intero con una barra di controllo elegante">
+      </div>
     </div>
   </div>
 </section>
 
 <section id="faq">
   <div class="wrap faq">
-    <h2>Domande frequenti</h2>
-    <p class="sub">Non trovi la tua domanda? Scrivici: <a href="mailto:beinke3@gmail.com">beinke3@gmail.com</a></p>
-    <details><summary>BlitzTV include canali o film?</summary><p>No. BlitzTV &#232; solo un lettore e non contiene contenuti. Ti serve una playlist di un provider IPTV. Usa solo playlist che hai il diritto di usare.</p></details>
-    <details><summary>Quali playlist funzionano?</summary><p>Accessi Xtream Codes (server, nome utente, password) e playlist M3U come link o file. Un link M3U Xtream viene configurato automaticamente come accesso Xtream – con guida, serie e catch-up.</p></details>
-    <details><summary>Quanto costa BlitzTV?</summary><p>Puoi provare BlitzTV gratis per 7 giorni con tutte le funzioni. Poi &#232; un acquisto unico – nessun abbonamento, tutti gli aggiornamenti futuri inclusi.</p></details>
-    <details><summary>Posso usare pi&#249; playlist?</summary><p>S&#236;. Aggiungi tutte le playlist che vuoi e passa dall&#39;una all&#39;altra in qualsiasi momento. Preferiti e avanzamento vengono salvati per playlist.</p></details>
-    <details><summary>Esiste una versione per Xbox?</summary><p>Una versione per Xbox &#232; in lavorazione. L&#39;idea: acquisti una volta e lo usi su PC e Xbox.</p></details>
-    <details><summary>Cosa mi serve?</summary><p>Un PC con Windows 10 o Windows 11 (64 bit) e una connessione Internet. Per il 4K &#232; consigliata una connessione veloce.</p></details>
+    <h2 class="rv">Domande frequenti</h2>
+    <p class="sub rv">Non trovi la tua domanda? Scrivici: <a href="mailto:beinke3@gmail.com">beinke3@gmail.com</a></p>
+    <details class="rv"><summary>BlitzTV include canali o film?</summary><p>No. BlitzTV &#232; solo un lettore e non contiene contenuti. Ti serve una playlist di un provider IPTV. Usa solo playlist che hai il diritto di usare.</p></details>
+    <details class="rv"><summary>Quali playlist funzionano?</summary><p>Accessi Xtream Codes (server, nome utente, password) e playlist M3U come link o file. Un link M3U Xtream viene configurato automaticamente come accesso Xtream – con guida, serie e catch-up.</p></details>
+    <details class="rv"><summary>Quanto costa BlitzTV?</summary><p>Puoi provare BlitzTV gratis per 7 giorni con tutte le funzioni. Poi &#232; un acquisto unico – nessun abbonamento, tutti gli aggiornamenti futuri inclusi.</p></details>
+    <details class="rv"><summary>Posso usare pi&#249; playlist?</summary><p>S&#236;. Aggiungi tutte le playlist che vuoi e passa dall&#39;una all&#39;altra in qualsiasi momento. Preferiti e avanzamento vengono salvati per playlist.</p></details>
+    <details class="rv"><summary>Esiste una versione per Xbox?</summary><p>Una versione per Xbox &#232; in lavorazione. L&#39;idea: acquisti una volta e lo usi su PC e Xbox.</p></details>
+    <details class="rv"><summary>Cosa mi serve?</summary><p>Un PC con Windows 10 o Windows 11 (64 bit) e una connessione Internet. Per il 4K &#232; consigliata una connessione veloce.</p></details>
   </div>
 </section>
 
-<section class="band">
+<section class="band end">
   <div class="wrap">
-    <h2>Provalo gratis</h2>
-    <p class="sub">Tutte le funzioni per 7 giorni – poi un acquisto unico.</p>
-    <a class="cta" href="https://apps.microsoft.com/detail/9N7PVLDVX9PN?cid=website-it">
+    <h2 class="rv">Provalo gratis</h2>
+    <p class="sub rv">Tutte le funzioni per 7 giorni – poi un acquisto unico.</p>
+    <a class="cta rv" href="https://apps.microsoft.com/detail/9N7PVLDVX9PN?cid=website-it">
       <svg viewBox="0 0 23 23" aria-hidden="true"><path fill="#fff" d="M1 1h10v10H1zM12 1h10v10H12zM1 12h10v10H1zM12 12h10v10H12z"/></svg>
       Scarica da Microsoft Store
     </a>
@@ -162,5 +202,6 @@
   </div>
 </footer>
 
+<script src="site.js" defer></script>
 </body>
 </html>

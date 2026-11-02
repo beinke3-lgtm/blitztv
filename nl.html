@@ -31,6 +31,7 @@
 <meta property="og:image" content="https://beinke3-lgtm.github.io/blitztv/img/og.jpg">
 <meta property="og:url" content="https://beinke3-lgtm.github.io/blitztv/nl.html">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"BlitzTV","applicationCategory":"MultimediaApplication",
  "operatingSystem":"Windows 10, Windows 11","inLanguage":"nl","description":"Live-tv, films en series uit je eigen playlist – snel, overzichtelijk, zonder abonnement.",
@@ -41,9 +42,20 @@
 </head>
 <body>
 
+<div class="progress" aria-hidden="true"></div>
+
 <header>
   <div class="wrap">
-    <a class="brand" href="#"><img src="img/logo.png" alt="">BlitzTV</a>
+    <a class="brand" href="#">
+      <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C7344F"/><stop offset="1" stop-color="#7A1228"/></linearGradient>
+          <clipPath id="bolt"><polygon points="55.5,10.5 72,10.5 58.5,41.5 74.5,41.5 42,90.5 50.5,54.5 30,54.5"/></clipPath>
+        </defs>
+        <rect width="100" height="100" rx="22" fill="url(#lg)"/>
+        <polygon points="55.5,10.5 72,10.5 58.5,41.5 74.5,41.5 42,90.5 50.5,54.5 30,54.5" fill="rgba(255,255,255,.28)"/>
+        <g clip-path="url(#bolt)"><rect class="charge" width="100" height="100" fill="#fff"/></g>
+      </svg>BlitzTV</a>
     <nav>
       <a href="#features">Functies</a>
       <a href="#screens">Beelden</a>
@@ -54,91 +66,119 @@
 </header>
 
 <div class="hero">
+  <div class="aura" aria-hidden="true"><i></i><i></i></div>
   <div class="wrap">
-    <h1>De snelle <span>IPTV-speler</span><br>voor Windows</h1>
-    <p class="lead">Live-tv met gids, films en series met verder kijken – uit je eigen playlist. Vul je Xtream Codes-gegevens of M3U-link in en klaar. Geen MAC-adres, niets uploaden naar externe websites, geen abonnement.</p>
-    <a class="cta" href="https://apps.microsoft.com/detail/9N7PVLDVX9PN?cid=website-nl">
-      <svg viewBox="0 0 23 23" aria-hidden="true"><path fill="#fff" d="M1 1h10v10H1zM12 1h10v10H12zM1 12h10v10H1zM12 12h10v10H12z"/></svg>
-      Downloaden in de Microsoft Store
-    </a>
-    <div class="price">7 dagen gratis proberen &#183; daarna eenmalige aankoop &#183; geen abonnement</div>
-    <img class="shot" src="img/en-1-live.jpg" width="1600" height="870" alt="BlitzTV: live-tv met zenderlijst, huidig programma en gids">
+    <h1><span class="in" style="--i:0">De snelle <em>IPTV-speler</em></span><br><span class="in" style="--i:1">voor Windows</span></h1>
+    <p class="lead in" style="--i:2">Live-tv met gids, films en series met verder kijken – uit je eigen playlist. Vul je Xtream Codes-gegevens of M3U-link in en klaar. Geen MAC-adres, niets uploaden naar externe websites, geen abonnement.</p>
+    <div class="in" style="--i:3">
+      <a class="cta" href="https://apps.microsoft.com/detail/9N7PVLDVX9PN?cid=website-nl">
+        <svg viewBox="0 0 23 23" aria-hidden="true"><path fill="#fff" d="M1 1h10v10H1zM12 1h10v10H12zM1 12h10v10H1zM12 12h10v10H12z"/></svg>
+        Downloaden in de Microsoft Store
+      </a>
+      <div class="price">7 dagen gratis proberen &#183; daarna eenmalige aankoop &#183; geen abonnement</div>
+    </div>
+    <div class="stage in" style="--i:4">
+      <div class="tilt">
+        <img class="shot" src="img/en-1-live.jpg" width="1600" height="870" alt="BlitzTV: live-tv met zenderlijst, huidig programma en gids">
+        <span class="sheen" aria-hidden="true"></span>
+      </div>
+    </div>
   </div>
 </div>
 
+<section class="stats">
+  <div class="wrap">
+    <div class="statgrid">
+      <div class="stat rv"><div class="num" dir="ltr" data-to="50000">50,000</div><p>zenders – lijst geladen in ongeveer 3 seconden</p></div>
+      <div class="stat rv"><div class="num" dir="ltr" data-from="9.9" data-to="0.4" data-dec="1" data-pre="&lt; " data-suf=" s">&lt; 0.4 s</div><p>zoeken in 100.000 films en 3,6 miljoen programma&#39;s</p></div>
+      <div class="stat rv"><div class="num" dir="ltr" data-to="4" data-suf="K">4K</div><p>hardwaredecodering via de videokaart</p></div>
+      <div class="stat rv"><div class="num" dir="ltr" data-from="100" data-to="0">0</div><p>reclame, tracking of verplicht account</p></div>
+    </div>
+    <p class="statnote rv">Gemeten in een belastingtest: 50.000 zenders, 100.000 films, 3,6 miljoen programma&#39;s.</p>
+  </div>
+</section>
+
 <section id="features">
   <div class="wrap">
-    <h2>Alles wat een goede IPTV-speler nodig heeft</h2>
-    <p class="sub">Licht, snel en overzichtelijk – ook met tienduizenden zenders en films.</p>
+    <h2 class="rv">Alles wat een goede IPTV-speler nodig heeft</h2>
+    <p class="sub rv">Licht, snel en overzichtelijk – ook met tienduizenden zenders en films.</p>
     <div class="grid">
-      <div class="card"><div class="icon">📺</div><h3>Live-tv met gids</h3><p>Het huidige programma met voortgangsbalk direct in de zenderlijst, plus wat daarna komt.</p></div>
-      <div class="card"><div class="icon">🎬</div><h3>Films &amp; series</h3><p>Detailpagina met cover, plot en beoordeling. Seizoenen en afleveringen overzichtelijk, verder kijken waar je was.</p></div>
-      <div class="card"><div class="icon">⏪</div><h3>Terugkijken</h3><p>Gemiste programma&#39;s van de afgelopen dagen bekijken – als je aanbieder dat ondersteunt.</p></div>
-      <div class="card"><div class="icon">🖥️</div><h3>Tweede scherm</h3><p>Video schermvullend op je tweede monitor, lijsten op de eerste. Delen via Discord toont alleen het beeld, zonder zwarte balken.</p></div>
-      <div class="card"><div class="icon">⚡</div><h3>Vloeiend tot 4K</h3><p>Hardwareversnelde weergave, snel zappen en automatisch opnieuw verbinden bij haperingen.</p></div>
-      <div class="card"><div class="icon">🔊</div><h3>Audio &amp; ondertitels</h3><p>Kies audiospoor en ondertitels – BlitzTV onthoudt je taal voor de volgende film.</p></div>
-      <div class="card"><div class="icon">🌍</div><h3>14 talen</h3><p>Nederlands, Engels, Duits, Frans, Spaans, Italiaans, Portugees, Turks, Pools, Russisch, Arabisch en meer.</p></div>
-      <div class="card"><div class="icon">🔒</div><h3>Geen reclame, geen tracking</h3><p>Je inloggegevens blijven versleuteld op je pc. BlitzTV verzamelt geen gegevens.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 2.5l4 3.5 4-3.5M9 21h6"/></svg></div><h3>Live-tv met gids</h3><p>Het huidige programma met voortgangsbalk direct in de zenderlijst, plus wat daarna komt.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7.5 4v16M16.5 4v16M3 9h4.5M3 15h4.5M16.5 9H21M16.5 15H21"/></svg></div><h3>Films &amp; series</h3><p>Detailpagina met cover, plot en beoordeling. Seizoenen en afleveringen overzichtelijk, verder kijken waar je was.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1"/><path d="M3.5 4v4.5H8"/><path d="M12 7.5V12l3 2"/></svg></div><h3>Terugkijken</h3><p>Gemiste programma&#39;s van de afgelopen dagen bekijken – als je aanbieder dat ondersteunt.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="12" height="9" rx="1.5"/><rect x="15.5" y="8" width="6.5" height="9" rx="1.5"/><path d="M6 19h4M8 14v5"/></svg></div><h3>Tweede scherm</h3><p>Video schermvullend op je tweede monitor, lijsten op de eerste. Delen via Discord toont alleen het beeld, zonder zwarte balken.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M13.5 2.5 5 13.5h6.5l-1 8 8.5-11h-6.5z"/></svg></div><h3>Vloeiend tot 4K</h3><p>Hardwareversnelde weergave, snel zappen en automatisch opnieuw verbinden bij haperingen.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 9h3.5L12 5v14l-4.5-4H4z"/><path d="M16 9.5a3.5 3.5 0 0 1 0 5M18.5 7a7 7 0 0 1 0 10"/></svg></div><h3>Audio &amp; ondertitels</h3><p>Kies audiospoor en ondertitels – BlitzTV onthoudt je taal voor de volgende film.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9M12 3C9.4 5.6 8.2 8.6 8.2 12s1.2 6.4 3.8 9"/></svg></div><h3>14 talen</h3><p>Nederlands, Engels, Duits, Frans, Spaans, Italiaans, Portugees, Turks, Pools, Russisch, Arabisch en meer.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3M12 15v2"/></svg></div><h3>Geen reclame, geen tracking</h3><p>Je inloggegevens blijven versleuteld op je pc. BlitzTV verzamelt geen gegevens.</p></div>
     </div>
   </div>
 </section>
 
 <section id="new" class="band">
   <div class="wrap">
-    <h2>Nieuw in versie 1.3</h2>
-    <p class="sub">Meer comfort bij tv-kijken op je pc.</p>
+    <h2 class="rv">Nieuw in versie 1.3</h2>
+    <p class="sub rv">Meer comfort bij tv-kijken op je pc.</p>
     <div class="grid">
-      <div class="card"><div class="icon">🔎</div><h3>Zoeken in de gids</h3><p>Vind je favoriete programma op alle zenders – zenders, programma&#39;s of beide.</p></div>
-      <div class="card"><div class="icon">🔔</div><h3>Herinneringen</h3><p>Klik op het belletje: kort voor de start krijg je een melding. BlitzTV kan zelfs automatisch overschakelen.</p></div>
-      <div class="card"><div class="icon">🌙</div><h3>Slaaptimer</h3><p>Van 15 minuten tot 3 uur, of aan het einde van het programma of de film – het geluid wordt zacht zachter.</p></div>
-      <div class="card"><div class="icon">⏯️</div><h3>M3U-gids &amp; mediatoetsen</h3><p>Gids (EPG) nu ook voor M3U-afspeellijsten. Mediatoetsen en Windows-mediabediening werken.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg></div><h3>Zoeken in de gids</h3><p>Vind je favoriete programma op alle zenders – zenders, programma&#39;s of beide.</p></div>
+      <div class="card rv"><div class="icon ring"><svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 21h4"/></svg></div><h3>Herinneringen</h3><p>Klik op het belletje: kort voor de start krijg je een melding. BlitzTV kan zelfs automatisch overschakelen.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.5 6.5 0 0 0 10 10z"/></svg></div><h3>Slaaptimer</h3><p>Van 15 minuten tot 3 uur, of aan het einde van het programma of de film – het geluid wordt zacht zachter.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 5.5v13l9-6.5z"/><path d="M16.5 5.5v13M20.5 5.5v13"/></svg></div><h3>M3U-gids &amp; mediatoetsen</h3><p>Gids (EPG) nu ook voor M3U-afspeellijsten. Mediatoetsen en Windows-mediabediening werken.</p></div>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2>In een minuut klaar</h2>
-    <p class="sub">Geen MAC-adressen overtypen, geen website om je playlist te uploaden.</p>
+    <h2 class="rv">In een minuut klaar</h2>
+    <p class="sub rv">Geen MAC-adressen overtypen, geen website om je playlist te uploaden.</p>
     <div class="steps">
-      <div class="step"><h3>Installeren</h3><p>Download BlitzTV in de Microsoft Store – 7 dagen gratis, zonder account.</p></div>
-      <div class="step"><h3>Playlist toevoegen</h3><p>Server, gebruikersnaam en wachtwoord van je aanbieder – of plak gewoon je M3U-link.</p></div>
-      <div class="step"><h3>Kijken</h3><p>Binnen een paar seconden zie je alle zenders, films en series. E&#233;n klik is genoeg.</p></div>
+      <div class="step rv"><h3>Installeren</h3><p>Download BlitzTV in de Microsoft Store – 7 dagen gratis, zonder account.</p></div>
+      <div class="step rv"><h3>Playlist toevoegen</h3><p>Server, gebruikersnaam en wachtwoord van je aanbieder – of plak gewoon je M3U-link.</p></div>
+      <div class="step rv"><h3>Kijken</h3><p>Binnen een paar seconden zie je alle zenders, films en series. E&#233;n klik is genoeg.</p></div>
     </div>
   </div>
 </section>
 
 <section id="screens">
   <div class="wrap">
-    <h2>Zo ziet BlitzTV eruit</h2>
-    <p class="sub">Donker, rustig en gericht op het belangrijkste.</p>
-    <div class="gallery">
-      <figure><img src="img/en-2-series.jpg" loading="lazy" alt="Series overzichtelijk: seizoenen, afleveringen, verder kijken"><figcaption>Series overzichtelijk: seizoenen, afleveringen, verder kijken</figcaption></figure>
-      <figure><img src="img/en-3-movie.jpg" loading="lazy" alt="Detailpagina met plot en beoordeling"><figcaption>Detailpagina met plot en beoordeling</figcaption></figure>
-      <figure><img src="img/en-4-archive.jpg" loading="lazy" alt="Terugkijken: gemiste programma&#39;s bekijken"><figcaption>Terugkijken: gemiste programma&#39;s bekijken</figcaption></figure>
-      <figure><img src="img/en-5-fullscreen.jpg" loading="lazy" alt="Volledig scherm met een elegante bedieningsbalk"><figcaption>Volledig scherm met een elegante bedieningsbalk</figcaption></figure>
+    <h2 class="rv">Zo ziet BlitzTV eruit</h2>
+    <p class="sub rv">Donker, rustig en gericht op het belangrijkste.</p>
+    <div class="show rv">
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="true">Series overzichtelijk: seizoenen, afleveringen, verder kijken</button>
+        <button role="tab" aria-selected="false">Detailpagina met plot en beoordeling</button>
+        <button role="tab" aria-selected="false">Terugkijken: gemiste programma&#39;s bekijken</button>
+        <button role="tab" aria-selected="false">Volledig scherm met een elegante bedieningsbalk</button>
+      </div>
+      <div class="frames">
+        <img class="on" src="img/en-2-series.jpg" width="1600" height="870" alt="Series overzichtelijk: seizoenen, afleveringen, verder kijken">
+        <img src="img/en-3-movie.jpg" width="1600" height="870" loading="lazy" alt="Detailpagina met plot en beoordeling">
+        <img src="img/en-4-archive.jpg" width="1600" height="870" loading="lazy" alt="Terugkijken: gemiste programma&#39;s bekijken">
+        <img src="img/en-5-fullscreen.jpg" width="1600" height="900" loading="lazy" alt="Volledig scherm met een elegante bedieningsbalk">
+      </div>
     </div>
   </div>
 </section>
 
 <section id="faq">
   <div class="wrap faq">
-    <h2>Veelgestelde vragen</h2>
-    <p class="sub">Staat je vraag er niet bij? Schrijf ons: <a href="mailto:beinke3@gmail.com">beinke3@gmail.com</a></p>
-    <details><summary>Zitten er zenders of films bij BlitzTV?</summary><p>Nee. BlitzTV is alleen een speler en bevat geen inhoud. Je hebt een playlist van een IPTV-aanbieder nodig. Gebruik alleen playlists waarvoor je de rechten hebt.</p></details>
-    <details><summary>Welke playlists werken?</summary><p>Xtream Codes-accounts (server, gebruikersnaam, wachtwoord) en M3U-playlists als link of bestand. Een Xtream-M3U-link wordt automatisch als Xtream-account ingesteld – met gids, series en terugkijken.</p></details>
-    <details><summary>Wat kost BlitzTV?</summary><p>Je kunt BlitzTV 7 dagen gratis en zonder beperkingen proberen. Daarna is het een eenmalige aankoop – geen abonnement, alle toekomstige updates inbegrepen.</p></details>
-    <details><summary>Kan ik meerdere playlists gebruiken?</summary><p>Ja. Voeg zoveel playlists toe als je wilt en wissel op elk moment. Favorieten en voortgang worden per playlist bewaard.</p></details>
-    <details><summary>Komt er een Xbox-versie?</summary><p>Er wordt aan een Xbox-versie gewerkt. Het plan: &#233;&#233;n keer kopen, op pc en Xbox gebruiken.</p></details>
-    <details><summary>Wat heb ik nodig?</summary><p>Een pc met Windows 10 of Windows 11 (64-bit) en een internetverbinding. Voor 4K is een snelle verbinding aan te raden.</p></details>
+    <h2 class="rv">Veelgestelde vragen</h2>
+    <p class="sub rv">Staat je vraag er niet bij? Schrijf ons: <a href="mailto:beinke3@gmail.com">beinke3@gmail.com</a></p>
+    <details class="rv"><summary>Zitten er zenders of films bij BlitzTV?</summary><p>Nee. BlitzTV is alleen een speler en bevat geen inhoud. Je hebt een playlist van een IPTV-aanbieder nodig. Gebruik alleen playlists waarvoor je de rechten hebt.</p></details>
+    <details class="rv"><summary>Welke playlists werken?</summary><p>Xtream Codes-accounts (server, gebruikersnaam, wachtwoord) en M3U-playlists als link of bestand. Een Xtream-M3U-link wordt automatisch als Xtream-account ingesteld – met gids, series en terugkijken.</p></details>
+    <details class="rv"><summary>Wat kost BlitzTV?</summary><p>Je kunt BlitzTV 7 dagen gratis en zonder beperkingen proberen. Daarna is het een eenmalige aankoop – geen abonnement, alle toekomstige updates inbegrepen.</p></details>
+    <details class="rv"><summary>Kan ik meerdere playlists gebruiken?</summary><p>Ja. Voeg zoveel playlists toe als je wilt en wissel op elk moment. Favorieten en voortgang worden per playlist bewaard.</p></details>
+    <details class="rv"><summary>Komt er een Xbox-versie?</summary><p>Er wordt aan een Xbox-versie gewerkt. Het plan: &#233;&#233;n keer kopen, op pc en Xbox gebruiken.</p></details>
+    <details class="rv"><summary>Wat heb ik nodig?</summary><p>Een pc met Windows 10 of Windows 11 (64-bit) en een internetverbinding. Voor 4K is een snelle verbinding aan te raden.</p></details>
   </div>
 </section>
 
-<section class="band">
+<section class="band end">
   <div class="wrap">
-    <h2>Nu gratis proberen</h2>
-    <p class="sub">Alle functies 7 dagen lang – daarna een eenmalige aankoop.</p>
-    <a class="cta" href="https://apps.microsoft.com/detail/9N7PVLDVX9PN?cid=website-nl">
+    <h2 class="rv">Nu gratis proberen</h2>
+    <p class="sub rv">Alle functies 7 dagen lang – daarna een eenmalige aankoop.</p>
+    <a class="cta rv" href="https://apps.microsoft.com/detail/9N7PVLDVX9PN?cid=website-nl">
       <svg viewBox="0 0 23 23" aria-hidden="true"><path fill="#fff" d="M1 1h10v10H1zM12 1h10v10H12zM1 12h10v10H1zM12 12h10v10H12z"/></svg>
       Downloaden in de Microsoft Store
     </a>
@@ -162,5 +202,6 @@
   </div>
 </footer>
 
+<script src="site.js" defer></script>
 </body>
 </html>

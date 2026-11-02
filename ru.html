@@ -31,6 +31,7 @@
 <meta property="og:image" content="https://beinke3-lgtm.github.io/blitztv/img/og.jpg">
 <meta property="og:url" content="https://beinke3-lgtm.github.io/blitztv/ru.html">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"BlitzTV","applicationCategory":"MultimediaApplication",
  "operatingSystem":"Windows 10, Windows 11","inLanguage":"ru","description":"Прямой эфир, фильмы и сериалы из вашего плейлиста — быстро, удобно, без подписки.",
@@ -41,9 +42,20 @@
 </head>
 <body>
 
+<div class="progress" aria-hidden="true"></div>
+
 <header>
   <div class="wrap">
-    <a class="brand" href="#"><img src="img/logo.png" alt="">BlitzTV</a>
+    <a class="brand" href="#">
+      <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C7344F"/><stop offset="1" stop-color="#7A1228"/></linearGradient>
+          <clipPath id="bolt"><polygon points="55.5,10.5 72,10.5 58.5,41.5 74.5,41.5 42,90.5 50.5,54.5 30,54.5"/></clipPath>
+        </defs>
+        <rect width="100" height="100" rx="22" fill="url(#lg)"/>
+        <polygon points="55.5,10.5 72,10.5 58.5,41.5 74.5,41.5 42,90.5 50.5,54.5 30,54.5" fill="rgba(255,255,255,.28)"/>
+        <g clip-path="url(#bolt)"><rect class="charge" width="100" height="100" fill="#fff"/></g>
+      </svg>BlitzTV</a>
     <nav>
       <a href="#features">Возможности</a>
       <a href="#screens">Скриншоты</a>
@@ -54,91 +66,119 @@
 </header>
 
 <div class="hero">
+  <div class="aura" aria-hidden="true"><i></i><i></i></div>
   <div class="wrap">
-    <h1>Быстрый <span>IPTV-плеер</span><br>для Windows</h1>
-    <p class="lead">Прямой эфир с программой, фильмы и сериалы с продолжением просмотра — из вашего собственного плейлиста. Введите данные Xtream Codes или ссылку M3U — и готово. Без MAC-адреса, без загрузки на сторонние сайты, без подписки.</p>
-    <a class="cta" href="https://apps.microsoft.com/detail/9N7PVLDVX9PN?cid=website-ru">
-      <svg viewBox="0 0 23 23" aria-hidden="true"><path fill="#fff" d="M1 1h10v10H1zM12 1h10v10H12zM1 12h10v10H1zM12 12h10v10H12z"/></svg>
-      Скачать в Microsoft Store
-    </a>
-    <div class="price">7 дней бесплатно &#183; затем разовая покупка &#183; без подписки</div>
-    <img class="shot" src="img/en-1-live.jpg" width="1600" height="870" alt="BlitzTV: прямой эфир со списком каналов, текущей передачей и программой">
+    <h1><span class="in" style="--i:0">Быстрый <em>IPTV-плеер</em></span><br><span class="in" style="--i:1">для Windows</span></h1>
+    <p class="lead in" style="--i:2">Прямой эфир с программой, фильмы и сериалы с продолжением просмотра — из вашего собственного плейлиста. Введите данные Xtream Codes или ссылку M3U — и готово. Без MAC-адреса, без загрузки на сторонние сайты, без подписки.</p>
+    <div class="in" style="--i:3">
+      <a class="cta" href="https://apps.microsoft.com/detail/9N7PVLDVX9PN?cid=website-ru">
+        <svg viewBox="0 0 23 23" aria-hidden="true"><path fill="#fff" d="M1 1h10v10H1zM12 1h10v10H12zM1 12h10v10H1zM12 12h10v10H12z"/></svg>
+        Скачать в Microsoft Store
+      </a>
+      <div class="price">7 дней бесплатно &#183; затем разовая покупка &#183; без подписки</div>
+    </div>
+    <div class="stage in" style="--i:4">
+      <div class="tilt">
+        <img class="shot" src="img/en-1-live.jpg" width="1600" height="870" alt="BlitzTV: прямой эфир со списком каналов, текущей передачей и программой">
+        <span class="sheen" aria-hidden="true"></span>
+      </div>
+    </div>
   </div>
 </div>
 
+<section class="stats">
+  <div class="wrap">
+    <div class="statgrid">
+      <div class="stat rv"><div class="num" dir="ltr" data-to="50000">50,000</div><p>каналов – список загружается примерно за 3 секунды</p></div>
+      <div class="stat rv"><div class="num" dir="ltr" data-from="9.9" data-to="0.4" data-dec="1" data-pre="&lt; " data-suf=" s">&lt; 0.4 s</div><p>поиск по 100 000 фильмов и 3,6 млн передач</p></div>
+      <div class="stat rv"><div class="num" dir="ltr" data-to="4" data-suf="K">4K</div><p>аппаратное декодирование на видеокарте</p></div>
+      <div class="stat rv"><div class="num" dir="ltr" data-from="100" data-to="0">0</div><p>рекламы, слежки или обязательного аккаунта</p></div>
+    </div>
+    <p class="statnote rv">Измерено в нагрузочном тесте: 50 000 каналов, 100 000 фильмов, 3,6 млн передач.</p>
+  </div>
+</section>
+
 <section id="features">
   <div class="wrap">
-    <h2>Всё, что нужно хорошему IPTV-плееру</h2>
-    <p class="sub">Лёгкий, быстрый и понятный — даже с десятками тысяч каналов и фильмов.</p>
+    <h2 class="rv">Всё, что нужно хорошему IPTV-плееру</h2>
+    <p class="sub rv">Лёгкий, быстрый и понятный — даже с десятками тысяч каналов и фильмов.</p>
     <div class="grid">
-      <div class="card"><div class="icon">📺</div><h3>Прямой эфир с программой</h3><p>Текущая передача с полосой прогресса прямо в списке каналов и то, что будет дальше.</p></div>
-      <div class="card"><div class="icon">🎬</div><h3>Фильмы и сериалы</h3><p>Страница с обложкой, описанием и рейтингом. Удобные сезоны и серии, продолжение с нужного места.</p></div>
-      <div class="card"><div class="icon">⏪</div><h3>Архив (catch-up)</h3><p>Смотрите пропущенные передачи за последние дни — если ваш провайдер это поддерживает.</p></div>
-      <div class="card"><div class="icon">🖥️</div><h3>Второй экран</h3><p>Видео на весь экран на втором мониторе, списки — на первом. При трансляции в Discord видно только изображение, без чёрных полос.</p></div>
-      <div class="card"><div class="icon">⚡</div><h3>Плавно до 4K</h3><p>Аппаратное ускорение, быстрое переключение и автоматическое переподключение при обрывах.</p></div>
-      <div class="card"><div class="icon">🔊</div><h3>Звук и субтитры</h3><p>Выбирайте звуковую дорожку и субтитры — BlitzTV запомнит ваш язык для следующего фильма.</p></div>
-      <div class="card"><div class="icon">🌍</div><h3>14 языков</h3><p>Русский, английский, немецкий, французский, испанский, итальянский, португальский, турецкий, польский, арабский и другие.</p></div>
-      <div class="card"><div class="icon">🔒</div><h3>Без рекламы и слежки</h3><p>Ваши данные входа хранятся в зашифрованном виде на вашем ПК. BlitzTV не собирает данные.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 2.5l4 3.5 4-3.5M9 21h6"/></svg></div><h3>Прямой эфир с программой</h3><p>Текущая передача с полосой прогресса прямо в списке каналов и то, что будет дальше.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7.5 4v16M16.5 4v16M3 9h4.5M3 15h4.5M16.5 9H21M16.5 15H21"/></svg></div><h3>Фильмы и сериалы</h3><p>Страница с обложкой, описанием и рейтингом. Удобные сезоны и серии, продолжение с нужного места.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1"/><path d="M3.5 4v4.5H8"/><path d="M12 7.5V12l3 2"/></svg></div><h3>Архив (catch-up)</h3><p>Смотрите пропущенные передачи за последние дни — если ваш провайдер это поддерживает.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="12" height="9" rx="1.5"/><rect x="15.5" y="8" width="6.5" height="9" rx="1.5"/><path d="M6 19h4M8 14v5"/></svg></div><h3>Второй экран</h3><p>Видео на весь экран на втором мониторе, списки — на первом. При трансляции в Discord видно только изображение, без чёрных полос.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M13.5 2.5 5 13.5h6.5l-1 8 8.5-11h-6.5z"/></svg></div><h3>Плавно до 4K</h3><p>Аппаратное ускорение, быстрое переключение и автоматическое переподключение при обрывах.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 9h3.5L12 5v14l-4.5-4H4z"/><path d="M16 9.5a3.5 3.5 0 0 1 0 5M18.5 7a7 7 0 0 1 0 10"/></svg></div><h3>Звук и субтитры</h3><p>Выбирайте звуковую дорожку и субтитры — BlitzTV запомнит ваш язык для следующего фильма.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9M12 3C9.4 5.6 8.2 8.6 8.2 12s1.2 6.4 3.8 9"/></svg></div><h3>14 языков</h3><p>Русский, английский, немецкий, французский, испанский, итальянский, португальский, турецкий, польский, арабский и другие.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3M12 15v2"/></svg></div><h3>Без рекламы и слежки</h3><p>Ваши данные входа хранятся в зашифрованном виде на вашем ПК. BlitzTV не собирает данные.</p></div>
     </div>
   </div>
 </section>
 
 <section id="new" class="band">
   <div class="wrap">
-    <h2>Новое в версии 1.3</h2>
-    <p class="sub">Ещё удобнее смотреть ТВ на компьютере.</p>
+    <h2 class="rv">Новое в версии 1.3</h2>
+    <p class="sub rv">Ещё удобнее смотреть ТВ на компьютере.</p>
     <div class="grid">
-      <div class="card"><div class="icon">🔎</div><h3>Поиск по телепрограмме</h3><p>Найдите любимую передачу на всех каналах – каналы, передачи или всё вместе.</p></div>
-      <div class="card"><div class="icon">🔔</div><h3>Напоминания</h3><p>Нажмите на колокольчик – незадолго до начала появится уведомление. BlitzTV может даже сам переключить канал.</p></div>
-      <div class="card"><div class="icon">🌙</div><h3>Таймер сна</h3><p>От 15 минут до 3 часов или в конце передачи или фильма – звук плавно затихает.</p></div>
-      <div class="card"><div class="icon">⏯️</div><h3>Телепрограмма для M3U и медиаклавиши</h3><p>Телепрограмма (EPG) теперь и для плейлистов M3U. Работают медиаклавиши и управление Windows.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg></div><h3>Поиск по телепрограмме</h3><p>Найдите любимую передачу на всех каналах – каналы, передачи или всё вместе.</p></div>
+      <div class="card rv"><div class="icon ring"><svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 21h4"/></svg></div><h3>Напоминания</h3><p>Нажмите на колокольчик – незадолго до начала появится уведомление. BlitzTV может даже сам переключить канал.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.5 6.5 0 0 0 10 10z"/></svg></div><h3>Таймер сна</h3><p>От 15 минут до 3 часов или в конце передачи или фильма – звук плавно затихает.</p></div>
+      <div class="card rv"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 5.5v13l9-6.5z"/><path d="M16.5 5.5v13M20.5 5.5v13"/></svg></div><h3>Телепрограмма для M3U и медиаклавиши</h3><p>Телепрограмма (EPG) теперь и для плейлистов M3U. Работают медиаклавиши и управление Windows.</p></div>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2>Готово за минуту</h2>
-    <p class="sub">Не нужно переписывать MAC-адреса и загружать плейлист на сайт.</p>
+    <h2 class="rv">Готово за минуту</h2>
+    <p class="sub rv">Не нужно переписывать MAC-адреса и загружать плейлист на сайт.</p>
     <div class="steps">
-      <div class="step"><h3>Установите</h3><p>Скачайте BlitzTV в Microsoft Store — 7 дней бесплатно, без регистрации.</p></div>
-      <div class="step"><h3>Добавьте плейлист</h3><p>Сервер, имя пользователя и пароль от провайдера — или просто вставьте ссылку M3U.</p></div>
-      <div class="step"><h3>Смотрите</h3><p>Через несколько секунд появятся все каналы, фильмы и сериалы. Достаточно одного клика.</p></div>
+      <div class="step rv"><h3>Установите</h3><p>Скачайте BlitzTV в Microsoft Store — 7 дней бесплатно, без регистрации.</p></div>
+      <div class="step rv"><h3>Добавьте плейлист</h3><p>Сервер, имя пользователя и пароль от провайдера — или просто вставьте ссылку M3U.</p></div>
+      <div class="step rv"><h3>Смотрите</h3><p>Через несколько секунд появятся все каналы, фильмы и сериалы. Достаточно одного клика.</p></div>
     </div>
   </div>
 </section>
 
 <section id="screens">
   <div class="wrap">
-    <h2>Как выглядит BlitzTV</h2>
-    <p class="sub">Тёмный, спокойный и без лишнего.</p>
-    <div class="gallery">
-      <figure><img src="img/en-2-series.jpg" loading="lazy" alt="Удобные сериалы: сезоны, серии, продолжение"><figcaption>Удобные сериалы: сезоны, серии, продолжение</figcaption></figure>
-      <figure><img src="img/en-3-movie.jpg" loading="lazy" alt="Страница с описанием и рейтингом"><figcaption>Страница с описанием и рейтингом</figcaption></figure>
-      <figure><img src="img/en-4-archive.jpg" loading="lazy" alt="Архив: смотрите пропущенные передачи"><figcaption>Архив: смотрите пропущенные передачи</figcaption></figure>
-      <figure><img src="img/en-5-fullscreen.jpg" loading="lazy" alt="Полный экран с элегантной панелью управления"><figcaption>Полный экран с элегантной панелью управления</figcaption></figure>
+    <h2 class="rv">Как выглядит BlitzTV</h2>
+    <p class="sub rv">Тёмный, спокойный и без лишнего.</p>
+    <div class="show rv">
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="true">Удобные сериалы: сезоны, серии, продолжение</button>
+        <button role="tab" aria-selected="false">Страница с описанием и рейтингом</button>
+        <button role="tab" aria-selected="false">Архив: смотрите пропущенные передачи</button>
+        <button role="tab" aria-selected="false">Полный экран с элегантной панелью управления</button>
+      </div>
+      <div class="frames">
+        <img class="on" src="img/en-2-series.jpg" width="1600" height="870" alt="Удобные сериалы: сезоны, серии, продолжение">
+        <img src="img/en-3-movie.jpg" width="1600" height="870" loading="lazy" alt="Страница с описанием и рейтингом">
+        <img src="img/en-4-archive.jpg" width="1600" height="870" loading="lazy" alt="Архив: смотрите пропущенные передачи">
+        <img src="img/en-5-fullscreen.jpg" width="1600" height="900" loading="lazy" alt="Полный экран с элегантной панелью управления">
+      </div>
     </div>
   </div>
 </section>
 
 <section id="faq">
   <div class="wrap faq">
-    <h2>Частые вопросы</h2>
-    <p class="sub">Не нашли свой вопрос? Напишите нам: <a href="mailto:beinke3@gmail.com">beinke3@gmail.com</a></p>
-    <details><summary>Есть ли в BlitzTV каналы или фильмы?</summary><p>Нет. BlitzTV — только плеер и не содержит контента. Нужен плейлист от IPTV-провайдера. Используйте только плейлисты, на которые у вас есть права.</p></details>
-    <details><summary>Какие плейлисты поддерживаются?</summary><p>Доступы Xtream Codes (сервер, имя пользователя, пароль) и плейлисты M3U в виде ссылки или файла. Ссылка M3U от Xtream автоматически настраивается как доступ Xtream — с программой, сериалами и архивом.</p></details>
-    <details><summary>Сколько стоит BlitzTV?</summary><p>BlitzTV можно бесплатно попробовать 7 дней со всеми функциями. Затем — разовая покупка: без подписки, все будущие обновления включены.</p></details>
-    <details><summary>Можно ли использовать несколько плейлистов?</summary><p>Да. Добавляйте сколько угодно плейлистов и переключайтесь между ними в любой момент. Избранное и прогресс сохраняются для каждого плейлиста.</p></details>
-    <details><summary>Есть ли версия для Xbox?</summary><p>Версия для Xbox в разработке. План: купить один раз и пользоваться на ПК и Xbox.</p></details>
-    <details><summary>Что нужно для работы?</summary><p>ПК с Windows 10 или Windows 11 (64 бит) и подключение к интернету. Для 4K рекомендуется быстрый канал.</p></details>
+    <h2 class="rv">Частые вопросы</h2>
+    <p class="sub rv">Не нашли свой вопрос? Напишите нам: <a href="mailto:beinke3@gmail.com">beinke3@gmail.com</a></p>
+    <details class="rv"><summary>Есть ли в BlitzTV каналы или фильмы?</summary><p>Нет. BlitzTV — только плеер и не содержит контента. Нужен плейлист от IPTV-провайдера. Используйте только плейлисты, на которые у вас есть права.</p></details>
+    <details class="rv"><summary>Какие плейлисты поддерживаются?</summary><p>Доступы Xtream Codes (сервер, имя пользователя, пароль) и плейлисты M3U в виде ссылки или файла. Ссылка M3U от Xtream автоматически настраивается как доступ Xtream — с программой, сериалами и архивом.</p></details>
+    <details class="rv"><summary>Сколько стоит BlitzTV?</summary><p>BlitzTV можно бесплатно попробовать 7 дней со всеми функциями. Затем — разовая покупка: без подписки, все будущие обновления включены.</p></details>
+    <details class="rv"><summary>Можно ли использовать несколько плейлистов?</summary><p>Да. Добавляйте сколько угодно плейлистов и переключайтесь между ними в любой момент. Избранное и прогресс сохраняются для каждого плейлиста.</p></details>
+    <details class="rv"><summary>Есть ли версия для Xbox?</summary><p>Версия для Xbox в разработке. План: купить один раз и пользоваться на ПК и Xbox.</p></details>
+    <details class="rv"><summary>Что нужно для работы?</summary><p>ПК с Windows 10 или Windows 11 (64 бит) и подключение к интернету. Для 4K рекомендуется быстрый канал.</p></details>
   </div>
 </section>
 
-<section class="band">
+<section class="band end">
   <div class="wrap">
-    <h2>Попробуйте бесплатно</h2>
-    <p class="sub">Все функции на 7 дней — затем разовая покупка.</p>
-    <a class="cta" href="https://apps.microsoft.com/detail/9N7PVLDVX9PN?cid=website-ru">
+    <h2 class="rv">Попробуйте бесплатно</h2>
+    <p class="sub rv">Все функции на 7 дней — затем разовая покупка.</p>
+    <a class="cta rv" href="https://apps.microsoft.com/detail/9N7PVLDVX9PN?cid=website-ru">
       <svg viewBox="0 0 23 23" aria-hidden="true"><path fill="#fff" d="M1 1h10v10H1zM12 1h10v10H12zM1 12h10v10H1zM12 12h10v10H12z"/></svg>
       Скачать в Microsoft Store
     </a>
@@ -162,5 +202,6 @@
   </div>
 </footer>
 
+<script src="site.js" defer></script>
 </body>
 </html>
