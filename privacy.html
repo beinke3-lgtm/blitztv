@@ -21,12 +21,12 @@
 <main>
 
 <h1>BlitzTV – Datenschutzerklärung</h1>
-<p class="muted">Stand: 30. Oktober 2026</p>
+<p class="muted">Stand: 31. Oktober 2026</p>
 
 <div class="card">
 <h2>Kurz gesagt</h2>
 <p>BlitzTV sammelt keine Daten über dich. Es gibt kein Konto, keine Werbung, keine Statistik und keine Analyse.
-Alles, was die App speichert, bleibt auf deinem PC.</p>
+Alles, was die App speichert, bleibt auf deinem Gerät (PC bzw. Xbox).</p>
 
 <h2>Verantwortlich</h2>
 <p>Blitz Software<br>
@@ -38,16 +38,35 @@ E-Mail: <a href="mailto:beinke3@gmail.com">beinke3@gmail.com</a></p>
 <ul>
   <li>Deine Playlists (Serveradresse, Benutzername, Passwort bzw. M3U-Link). Passwort und Link werden mit der
       Windows-Datenschutzfunktion (DPAPI) verschlüsselt und können nur von deinem Windows-Benutzerkonto gelesen werden.</li>
-  <li>Favoriten, Wiedergabefortschritt, zuletzt gesehene Inhalte und Einstellungen (Sprache, Lautstärke, Fenstergröße).</li>
+  <li>Favoriten, Wiedergabefortschritt, zuletzt gesehene Inhalte, Erinnerungen an Sendungen und Einstellungen (Sprache,
+      Lautstärke, Fenstergröße).</li>
+  <li>Ein kleines Fehlerprotokoll (<code>log.txt</code>, höchstens 200 KB) mit technischen Meldungen. Adressen und
+      Zugangsdaten werden darin unkenntlich gemacht. Es verlässt deinen PC nur, wenn du es selbst weitergibst
+      (Optionen → Allgemein → „Infos kopieren“, z. B. für eine E-Mail an uns).</li>
   <li>Ein Zwischenspeicher für Senderlisten, Senderlogos und Cover, damit die App schneller startet. Die Senderlisten
       werden ebenfalls verschlüsselt gespeichert, weil die Stream-Adressen oft deine Zugangsdaten enthalten.</li>
 </ul>
 <p>Diese Daten werden nicht an uns oder Dritte übertragen. Bei der Microsoft-Store-Version werden sie beim Deinstallieren
 entfernt; bei einer Installation ohne Store kannst du den Ordner <code>%AppData%\BlitzTV</code> nach dem Deinstallieren selbst löschen.</p>
 
+<h2>Auf der Xbox</h2>
+<ul>
+  <li>Gespeichert wird dasselbe wie am PC, im geschützten App-Speicher der Konsole, auf den nur BlitzTV zugreifen kann.
+      Passwort und M3U-Link sind mit der Windows-Datenschutzfunktion der Konsole verschlüsselt; die Senderlisten liegen
+      dort unverschlüsselt, aber ebenfalls nur im App-Speicher.</li>
+  <li>Das Fehlerprotokoll (<code>log.txt</code>, höchstens 512 KB) enthält technische Meldungen und den Namen des Senders
+      bzw. Titels, der gerade geöffnet wurde (um Wiedergabeprobleme eingrenzen zu können). Adressen und Zugangsdaten
+      werden unkenntlich gemacht. Es bleibt auf der Konsole.</li>
+  <li>Playlist bequem per Handy oder PC eintragen: Solange der Einrichtungsbildschirm offen ist, startet BlitzTV einen
+      kleinen Webserver in deinem Heimnetz (Port 8090). Er ist nur aus deinem eigenen Netz erreichbar und nimmt nur
+      Eingaben mit dem Code an, der auf dem Fernseher steht. Was du dort einträgst, geht innerhalb deines Heimnetzes
+      direkt an deine Xbox (unverschlüsselt per HTTP, wie bei vielen Geräten im Heimnetz) – nicht an uns.</li>
+</ul>
+
 <h2>Verbindungen ins Internet</h2>
 <p>BlitzTV verbindet sich mit den Servern der Playlists, die du selbst einträgst (dein IPTV-Anbieter), um Listen,
-Programminformationen und Streams zu laden. Senderlogos und Cover lädt BlitzTV von den Adressen, die in deiner Playlist
+Programminformationen und Streams zu laden. Programmdaten (EPG) lädt BlitzTV außerdem von dem Programm-Link, den deine
+Playlist enthält oder den du selbst einträgst. Senderlogos und Cover lädt BlitzTV von den Adressen, die in deiner Playlist
 stehen – das können auch Server anderer Firmen sein (z. B. Bilderdienste). Dabei sieht der jeweilige Server – wie bei jeder
 Internetverbindung – deine IP-Adresse. Für diese Server gilt die Datenschutzerklärung des jeweiligen Betreibers.
 BlitzTV enthält selbst keine Inhalte.</p>
@@ -66,12 +85,12 @@ Datenschutz-Aufsichtsbehörde zu beschweren.</p>
 <hr>
 
 <h1>BlitzTV – Privacy Policy</h1>
-<p class="muted">Last updated: October 30, 2026</p>
+<p class="muted">Last updated: October 31, 2026</p>
 
 <div class="card">
 <h2>In short</h2>
 <p>BlitzTV does not collect any data about you. There is no account, no advertising, no tracking and no analytics.
-Everything the app stores stays on your PC.</p>
+Everything the app stores stays on your device (PC or Xbox).</p>
 
 <h2>Responsible</h2>
 <p>Blitz Software<br>
@@ -83,16 +102,34 @@ Email: <a href="mailto:beinke3@gmail.com">beinke3@gmail.com</a></p>
 <ul>
   <li>Your playlists (server address, user name, password or M3U link). Password and link are encrypted with the
       Windows data protection API (DPAPI) and can only be read by your Windows user account.</li>
-  <li>Favorites, playback progress, recently watched items and settings (language, volume, window size).</li>
+  <li>Favorites, playback progress, recently watched items, show reminders and settings (language, volume, window size).</li>
+  <li>A small error log (<code>log.txt</code>, at most 200 KB) with technical messages. Addresses and login details are
+      masked in it. It only leaves your PC if you pass it on yourself (Options → General → “Copy info”, e.g. for an
+      email to us).</li>
   <li>A cache of channel lists, channel logos and covers so the app starts faster. Channel lists are stored encrypted
       as well, because stream addresses often contain your login details.</li>
 </ul>
 <p>This data is never sent to us or to third parties. The Microsoft Store version removes it when you uninstall the app;
 for an installation outside the Store you can delete the folder <code>%AppData%\BlitzTV</code> yourself after uninstalling.</p>
 
+<h2>On Xbox</h2>
+<ul>
+  <li>The same data as on PC is stored in the console's protected app storage, which only BlitzTV can access.
+      Password and M3U link are encrypted with the console's Windows data protection; channel lists are stored
+      unencrypted there, but likewise only in the app storage.</li>
+  <li>The error log (<code>log.txt</code>, at most 512 KB) contains technical messages and the name of the channel or
+      title that was opened (to help narrow down playback problems). Addresses and login details are masked.
+      It stays on the console.</li>
+  <li>Entering a playlist from your phone or PC: while the setup screen is open, BlitzTV starts a small web server in your
+      home network (port 8090). It can only be reached from your own network and only accepts input with the code shown on
+      the TV. What you enter there goes directly to your Xbox within your home network (unencrypted HTTP, like many home
+      network devices) – not to us.</li>
+</ul>
+
 <h2>Internet connections</h2>
 <p>BlitzTV connects to the servers of the playlists you enter yourself (your IPTV provider) to load lists,
-program information and streams. Channel logos and covers are loaded from the addresses listed in your playlist –
+program information and streams. TV guide data (EPG) is also loaded from the guide link contained in your playlist
+or entered by you. Channel logos and covers are loaded from the addresses listed in your playlist –
 these may be servers of other companies (e.g. image services). Like with any internet connection, the respective server
 can see your IP address. The privacy policy of its operator applies. BlitzTV itself does not contain any content.</p>
 
