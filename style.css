@@ -185,6 +185,7 @@ details[open] summary::after { transform: translateY(2px) rotate(-135deg); }
 details p { color: var(--muted); margin: 10px 0 0; }
 
 .band { text-align: center; background: linear-gradient(180deg, transparent, rgba(155, 27, 53, .18)); }
+.band .card { text-align: start; }
 .end h2 { font-size: clamp(30px, 4vw, 44px); }
 
 /* Fuß */
