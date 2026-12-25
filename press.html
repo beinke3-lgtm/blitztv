@@ -6,32 +6,29 @@
 <title>BlitzTV – Presse / Press</title>
 <meta name="robots" content="index,follow">
 <link rel="icon" type="image/png" href="img/favicon.png">
+<meta name="theme-color" content="#08090c">
 <style>
-  :root { --bg:#141016; --panel:#1E1922; --fg:#F2EEF0; --muted:#A79CA3; --accent:#C7344F; --line:#33293A; }
+  /* gleiche Farben und Schriften wie die Webseite (stil.css) */
+  :root { --bg:#08090c; --panel:transparent; --fg:#f3f2ef; --muted:#8b909d; --accent:#e4566f; --line:rgba(255,255,255,.12); }
   * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 "Segoe UI", system-ui, sans-serif; }
-  main { max-width:900px; margin:0 auto; padding:40px 16px 64px; }
-  h1 { font-size:30px; margin:0 0 4px; }
-  h2 { font-size:20px; margin:34px 0 8px; }
-  p, li { color:#D9D2D6; }
-  .muted { color:var(--muted); font-size:14px; }
-  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:6px 24px 20px; margin-top:24px; }
-  a { color:var(--accent); }
-  table { border-collapse:collapse; width:100%; }
-  td { padding:7px 10px 7px 0; border-bottom:1px solid var(--line); vertical-align:top; }
-  td:first-child { color:var(--muted); width:38%; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; margin-top:12px; }
-  .grid a { display:block; text-decoration:none; color:var(--muted); font-size:14px; }
-  .grid img { width:100%; border-radius:8px; border:1px solid var(--line); display:block; margin-bottom:6px; }
-  .brand { display:flex; align-items:center; gap:14px; margin-bottom:18px; }
-  .brand img { width:56px; height:56px; border-radius:13px; }
-  .lang { float:right; font-size:14px; }
-  hr { border:0; border-top:1px solid var(--line); margin:44px 0; }
-  textarea { width:100%; min-height:120px; background:#0D0A0E; color:var(--fg); border:1px solid var(--line); border-radius:8px; padding:10px; font:14px/1.5 inherit; }
+  body { margin:0; background:radial-gradient(900px 480px at 88% -120px, #3b2632, transparent) no-repeat #08090c; color:var(--fg); font:17px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+  main { max-width:1000px; margin:0 auto; padding:28px 22px 80px; }
+  .kopf { display:flex; gap:11px; align-items:center; color:#f3f2ef; font:600 19px/1 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; text-decoration:none; margin-bottom:56px; } .kopf svg { width:28px; }
+  h1 { font:600 clamp(34px, 5vw, 56px)/1.05 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; letter-spacing:-.035em; margin:0 0 8px; text-wrap:balance; }
+  h2 { font:600 21px/1.3 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; margin:34px 0 8px; color:#f3f2ef; }
+  p, li, address { color:#b9bcc6; font-style:normal; } li { margin-bottom:6px; }
+  .muted { color:var(--muted); font-size:15px; } .card { border-top:1px solid var(--line); margin-top:26px; }
+  a { color:#f3f2ef; text-decoration-color:var(--accent); text-underline-offset:4px; } code { font-size:.92em; color:#e8d9d4; }
+  hr { border:0; border-top:1px solid var(--line); margin:72px 0 56px; }
+  table { border-collapse:collapse; width:100%; } td { padding:9px 12px 9px 0; border-bottom:1px solid var(--line); vertical-align:top; color:#b9bcc6; } td:first-child { color:var(--muted); width:30%; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:18px; margin-top:14px; } .grid a { text-decoration:none; color:var(--muted); font-size:15px; } .grid img { width:100%; border-radius:4px; display:block; margin-bottom:7px; }
+  .brand { display:flex; align-items:center; gap:18px; } .brand img { width:64px; height:64px; border-radius:14px; } .lang { float:right; font-size:15px; }
+  textarea { width:100%; min-height:150px; background:#101319; color:#f3f2ef; border:1px solid var(--line); border-radius:4px; padding:14px; font:15px/1.55 inherit; }
 </style>
 </head>
 <body>
 <main>
+<a class="kopf" href="index.html"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#9B1B35"/><polygon points="55.5,10.5 72,10.5 58.5,41.5 74.5,41.5 42,90.5 50.5,54.5 30,54.5" fill="#fff"/></svg>BlitzTV</a>
 
 <a class="lang" href="#en">English ↓</a>
 <div class="brand"><img src="img/logo.png" alt="BlitzTV Logo"><div><h1>BlitzTV – Presse</h1>
@@ -60,6 +57,8 @@ BlitzTV enthält selbst keine Sender oder Inhalte und ist mit keinem IPTV-Anbiet
   <li>Xtream Codes und M3U direkt eintragen – keine MAC-Adresse, kein Hochladen auf eine Webseite</li>
   <li>Live-TV mit laufender Sendung in der Senderliste, Suche im Programm, Erinnerungen, Archiv</li>
   <li>Filme und Serien mit Detailseite, Staffeln, Folgen und Weiterschauen</li>
+  <li>Kinomodus (Taste T): nur das Bild im Fenster, daneben Platz für anderes</li>
+  <li>PIN-Sperre für Sender, Filme und ganze Kategorien</li>
   <li>Zweiter Bildschirm: Video auf einem Monitor, Listen auf dem anderen – Discord-Freigabe ohne schwarze Balken</li>
   <li>Hardware-beschleunigt, flüssig auch in 4K, Schlaf-Timer, Medientasten, Tonspur- und Untertitelwahl</li>
   <li>Auch für sehr große Playlists gebaut (getestet mit 50.000 Sendern und 100.000 Filmen)</li>
@@ -112,6 +111,8 @@ and is not affiliated with any IPTV provider.</p>
   <li>Enter Xtream Codes or M3U directly – no MAC address, no uploading to a website</li>
   <li>Live TV with the current show in the channel list, TV guide search, reminders, catch-up</li>
   <li>Movies and series with detail pages, seasons, episodes and resume</li>
+  <li>Cinema mode (T key): just the picture in a window, with room for something else next to it</li>
+  <li>PIN lock for channels, movies and whole categories</li>
   <li>Second screen: video on one monitor, lists on the other – Discord sharing without black bars</li>
   <li>Hardware-accelerated, smooth even in 4K, sleep timer, media keys, audio track and subtitle selection</li>
   <li>Built for very large playlists (tested with 50,000 channels and 100,000 movies)</li>
